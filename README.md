@@ -2,7 +2,7 @@
 
 **Embroidery Video Studio Pro for Windows — downloads and release notes (Excess Pro Net LLC)**
 
-Turn machine embroidery designs (PES, DST, JEF, VP3, EXP, HUS, VIP, XXX, SEW and more)
+Turn machine embroidery designs (PES, DST, JEF, VP3, EXP, HUS, XXX, SEW and more)
 into animated stitch-out videos for Etsy, Instagram Reels, TikTok and YouTube.
 Batch rendering, real thread colours, on your own computer.
 
