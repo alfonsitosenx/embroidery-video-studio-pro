@@ -16,9 +16,17 @@ Get the latest installer from the [Releases](../../releases/latest) page.
 
 ## Requirements
 
-Windows 10 or 11, 64-bit. Rendering requires an activated licence.
+Windows 10 or 11, 64-bit. Your first 3 videos are free, in full quality. After that, rendering
+requires an activated licence.
 
 ## Release notes
+
+### 2.0.4
+- New: your first 3 videos are free, in full quality and with no watermark. Only finished
+  videos count; a stopped or failed render does not.
+- The licence window, status bar and header show how many free videos are left.
+- The licence agreement now lists exactly what is sent when you activate a licence.
+- Activated licences are not affected.
 
 ### 2.0.3
 - Stronger licence protection on your computer.
