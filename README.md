@@ -21,6 +21,15 @@ requires an activated licence.
 
 ## Release notes
 
+### 2.0.5
+- Reinstalled? Enter your key again and your licence is restored. It does not use another activation.
+- The Microsoft Store and desktop versions on one computer now share one activation.
+- If a licence is already active, the app now explains what to do next.
+- Deactivating without an internet connection no longer loses your licence. The app asks you to connect first.
+- The licence window always shows its buttons and messages.
+- `.vip` was removed from the file picker, because the app could not read those files.
+- Video rendering is unchanged.
+
 ### 2.0.4
 - New: your first 3 videos are free, in full quality and with no watermark. Only finished
   videos count; a stopped or failed render does not.
